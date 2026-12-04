@@ -861,3 +861,8 @@ a.wa-float:hover .wa-label, a.wa-float:focus-visible .wa-label { opacity: 1; tra
 }
 @media (hover: none) { .wa-label { display: none; } }
 @media (prefers-reduced-motion: reduce) { a.wa-float, a.wa-float::before, a.wa-float::after, a.wa-float .logo { animation: none; } }
+
+/* Recruiter copy additions */
+.tool-groups .tg-wide { grid-column: 1 / -1; }
+.tool-groups .tg-wide p { margin-top: 6px; color: var(--text-2); }
+.contact .contact-lead { margin: 0 0 clamp(20px, 3vw, 32px); }
